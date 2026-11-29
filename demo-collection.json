@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "p-identity",
+      "name": "Brand identity",
+      "description": "A visual language with character. Collecting marks, systems, and unexpected color combinations.",
+      "color": "#c88667",
+      "createdAt": 1780000000000
+    },
+    {
+      "id": "p-editorial",
+      "name": "Editorial explorations",
+      "description": "Finding a rhythm between type, image, and the space in between.",
+      "color": "#8c78ba",
+      "createdAt": 1780000000000
+    },
+    {
+      "id": "p-digital",
+      "name": "Digital experiences",
+      "description": "Interfaces that feel considered, intuitive, and a little unexpected.",
+      "color": "#6f8d9c",
+      "createdAt": 1780000000000
+    }
+  ],
+  "references": [
+    {
+      "id": "r-type",
+      "projectId": "p-editorial",
+      "type": "website",
+      "title": "Type with a point of view",
+      "url": "https://www.typewolf.com/",
+      "previewUrl": "",
+      "cover": "type-study",
+      "notes": "Look at the contrast between a confident serif and a quiet supporting sans. A useful starting point for the editorial project.",
+      "tags": [
+        "typography",
+        "editorial"
+      ],
+      "favorite": true,
+      "createdAt": 1795500000000
+    },
+    {
+      "id": "r-color",
+      "projectId": "p-identity",
+      "type": "website",
+      "title": "Unexpected color companions",
+      "url": "https://coolors.co/",
+      "previewUrl": "",
+      "cover": "color-study",
+      "notes": "Muted green, pale yellow, and a cool blue. Explore contrast without making the palette feel loud.",
+      "tags": [
+        "color",
+        "palette"
+      ],
+      "favorite": false,
+      "createdAt": 1795490000000
+    },
+    {
+      "id": "r-objects",
+      "projectId": "p-identity",
+      "type": "website",
+      "title": "Everyday things, reconsidered",
+      "url": "https://design-milk.com/",
+      "previewUrl": "",
+      "cover": "objects",
+      "notes": "A reminder to look beyond screens. Materials and physical objects can inform the visual identity, too.",
+      "tags": [
+        "form",
+        "materials"
+      ],
+      "favorite": false,
+      "createdAt": 1795480000000
+    },
+    {
+      "id": "r-editorial",
+      "projectId": "p-editorial",
+      "type": "website",
+      "title": "The beauty of leaving space",
+      "url": "https://www.itsnicethat.com/",
+      "previewUrl": "",
+      "cover": "editorial",
+      "notes": "A slower visual rhythm: generous margins, one strong image, and typography that gives the page room to breathe.",
+      "tags": [
+        "layout",
+        "whitespace"
+      ],
+      "favorite": true,
+      "createdAt": 1795470000000
+    },
+    {
+      "id": "r-identity",
+      "projectId": "p-identity",
+      "type": "website",
+      "title": "An identity that feels alive",
+      "url": "https://www.underconsideration.com/brandnew/",
+      "previewUrl": "",
+      "cover": "identity",
+      "notes": "How can a simple mark expand into a whole system? Keep an eye on flexible shapes and expressive applications.",
+      "tags": [
+        "branding",
+        "identity"
+      ],
+      "favorite": false,
+      "createdAt": 1795460000000
+    },
+    {
+      "id": "r-digital",
+      "projectId": "p-digital",
+      "type": "website",
+      "title": "A different kind of homepage",
+      "url": "https://www.awwwards.com/",
+      "previewUrl": "",
+      "cover": "web-layout",
+      "notes": "Study the hierarchy before the animation. The best interaction still needs a clear path through the page.",
+      "tags": [
+        "web design",
+        "interaction"
+      ],
+      "favorite": false,
+      "createdAt": 1795450000000
+    },
+    {
+      "id": "r-image",
+      "projectId": "p-editorial",
+      "type": "image",
+      "title": "A quieter kind of landscape",
+      "url": "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1200&auto=format&fit=crop&q=80",
+      "previewUrl": "",
+      "cover": "image-study",
+      "notes": "Natural layers as a composition reference. Try translating the rhythm into an editorial grid.",
+      "tags": [
+        "composition",
+        "nature"
+      ],
+      "favorite": true,
+      "createdAt": 1795440000000
+    },
+    {
+      "id": "r-archive",
+      "projectId": "p-digital",
+      "type": "website",
+      "title": "Collecting is a creative practice",
+      "url": "https://www.are.na/",
+      "previewUrl": "",
+      "cover": "archive",
+      "notes": "References become more interesting when connections appear between them. Leave a note so the future version of you remembers why.",
+      "tags": [
+        "research",
+        "archives"
+      ],
+      "favorite": false,
+      "createdAt": 1795430000000
+    }
+  ]
+}
